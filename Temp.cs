@@ -18,8 +18,10 @@ namespace GIK299_L2_Labbgrupp27
 
         }
 
-
-
+        public double beraknadmedeltemp()
+        {
+            double summa
+        }
 
 
 
