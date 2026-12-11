@@ -8,7 +8,10 @@ namespace GIK299_L2_Labbgrupp27
     {
         private int[] temperaturer;
 
-
+        public Temp(int[] temperaturer)
+        {
+            this.temperaturer = temperaturer;
+        }
 
 
 
