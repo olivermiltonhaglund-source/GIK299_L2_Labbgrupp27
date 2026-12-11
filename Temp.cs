@@ -15,6 +15,10 @@ namespace GIK299_L2_Labbgrupp27
 
         public void VisaAllaTemp()
         {
+            for (int i = 0; i < temperaturer.Length; i++)
+            {
+                Console.WriteLine($"Dag {i + 1}: {temperaturer[i]}°C");
+            }
 
         }
 
