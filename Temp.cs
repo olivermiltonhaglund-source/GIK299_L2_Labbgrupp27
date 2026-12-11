@@ -12,7 +12,7 @@ namespace GIK299_L2_Labbgrupp27
         {
             this.temperaturer = temperaturer;
         }
-        
+
         public void VisaAllaTemp()
         {
 
@@ -51,6 +51,9 @@ namespace GIK299_L2_Labbgrupp27
 
         }
         public void FiltreraTemp(int temperaturgrans)
+        
+
+        
 
 
 
