@@ -6,5 +6,21 @@ namespace GIK299_L2_Labbgrupp27
 {
     internal class Temp
     {
+        private int[] temperaturer;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
     }
 }
