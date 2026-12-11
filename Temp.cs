@@ -34,8 +34,14 @@ namespace GIK299_L2_Labbgrupp27
         {
             return 0;
         }
+        public void SorteraStigande()
+        {
 
+        }
+        public void SorteraFallande()
+        {
 
+        }
 
 
 
