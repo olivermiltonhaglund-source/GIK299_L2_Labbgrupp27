@@ -18,10 +18,24 @@ namespace GIK299_L2_Labbgrupp27
 
         }
 
-        public double beraknadmedeltemp()
+        public double BeraknaMedelTemp()
         {
-            double summa
+            return 0;
         }
+        public void HittaHogstaTemp()
+        {
+
+        }
+        public void HittaLagstaTemp()
+        {
+
+        }
+        public double BeraknaMedian()
+        {
+            return 0;
+        }
+
+
 
 
 
