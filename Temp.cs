@@ -42,7 +42,15 @@ namespace GIK299_L2_Labbgrupp27
         {
 
         }
+        public void VisaDagInfo(int dag)
+        {
 
+        }
+        public void VisaVanligasteTemp()
+        {
+
+        }
+        public void FiltreraTemp(int temperaturgrans)
 
 
 
