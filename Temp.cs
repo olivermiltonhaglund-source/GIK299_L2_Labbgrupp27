@@ -76,7 +76,16 @@ namespace GIK299_L2_Labbgrupp27
         // JONATHAN LÖSER (CASE 5
         public double BeraknaMedian()
         {
-            return 0;
+            int[] kopia = new int[temperaturer.Length];
+            for (int i = 0; i < temperaturer.Length; i++)
+            {
+                kopia[i] = temperaturer[i];
+            }
+
+            Array.Sort(kopia);
+            int mitten = kopia.Length / 2;
+
+            return kopia[mitten];
         }
         public void SorteraFallande()
         {

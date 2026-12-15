@@ -50,11 +50,11 @@
                         break;
                     //Userstory 4
                     case 4:
-
+                        analys.HittaLagstaTemp();
                         break;
                     //Userstory 5
                     case 5:
-
+                        Console.WriteLine($"Median: {analys.BeraknaMedian():F1}°C");
                         break;
                     //Userstory 6
                     case 6:
