@@ -41,7 +41,7 @@
                     break;
                 //Userstory 3
                 case 3:
-
+                    analys.HittaHogstaTemp();
                     break;
                 //Userstory 4
                 case 4:

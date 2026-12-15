@@ -34,7 +34,23 @@ namespace GIK299_L2_Labbgrupp27
         }
         public void HittaHogstaTemp()
         {
-
+            int hogsta = temperaturer[0];
+            for (int i = 1; i < temperaturer.Length; i++)
+            {
+                if (temperaturer[i] > hogsta)
+                { 
+                    hogsta = temperaturer[i];
+                }
+            }
+            Console.WriteLine($"Högsta temperatur: {hogsta}°C");
+            Console.WriteLine("Dag/Dagar");
+            for (int i = 0; i < temperaturer.Length; i++)
+            {
+                if (temperaturer[i]== hogsta)
+                {
+                    Console.WriteLine($"Dag {i + 1}");
+                }
+            }
         }
         public void HittaLagstaTemp()
         {
