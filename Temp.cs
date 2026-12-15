@@ -88,7 +88,7 @@ namespace GIK299_L2_Labbgrupp27
         // OLIVER LÖSER
         public void VisaVanligasteTemp()
         {
-
+            
         }
         //NÅGON AV OSS LÖSER
         public void FiltreraTemp(int temperaturgrans)
