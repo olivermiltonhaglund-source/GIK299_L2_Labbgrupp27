@@ -24,7 +24,13 @@ namespace GIK299_L2_Labbgrupp27
 
         public double BeraknaMedelTemp()
         {
-            return 0;
+            int summa = 0;
+
+            for (int i = 0; i < temperaturer.Length; i++)
+            {
+                summa += temperaturer[i];
+            }
+            return (double)summa / temperaturer.Length;
         }
         public void HittaHogstaTemp()
         {
@@ -37,10 +43,6 @@ namespace GIK299_L2_Labbgrupp27
         public double BeraknaMedian()
         {
             return 0;
-        }
-        public void SorteraStigande()
-        {
-
         }
         public void SorteraFallande()
         {

@@ -5,6 +5,18 @@
 
         static void Main(string[] args)
         {
+            Console.WriteLine("J & O TEMPANALYS");
+            Console.WriteLine("1. Visa alla temperaturer");
+            Console.WriteLine("2. Visa medeltemperatur");
+            Console.WriteLine("3. Hitta högsta temperatur");
+            Console.WriteLine("4.Hitta Lägsta temperatur");
+            Console.WriteLine("5.Visa median");
+            Console.WriteLine("6. Sortera temperaturer");
+            Console.WriteLine("7. Filtrera temperaturer");
+            Console.WriteLine("8.Visa inforamtion om en dag");
+            Console.WriteLine("9.Visa vanligaste temperatur");
+            // Userstory 1
+            int val = int.Parse(Console.ReadLine());
             int[] temperaturer = new int[31];
 
             Random random = new Random();
@@ -15,6 +27,8 @@
             Temp analys = new Temp(temperaturer);
 
             analys.VisaAllaTemp();
+            // Userstory 2
+            Console.WriteLine($"Medeltemperatur: {analys.BeraknaMedelTemp():F1}°C");
 
         }
     }
