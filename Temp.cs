@@ -71,7 +71,19 @@ namespace GIK299_L2_Labbgrupp27
         // OLIVER LÖSER
         public void VisaDagInfo(int dag)
         {
-
+            Console.WriteLine($"Dag {dag}: {temperaturer[dag-1]}°C");
+            if (dag> 1)
+            {
+                Console.WriteLine($"Dag innan: {temperaturer[dag - 2]}°C");
+            }
+            if (dag< 31)
+            {
+                Console.WriteLine($"Dag efter: {temperaturer[dag]}°C");
+            }
+            if (dag< 1 || dag> 31)
+            {
+                Console.WriteLine("Ogiltig dag");
+            }
         }
         // OLIVER LÖSER
         public void VisaVanligasteTemp()

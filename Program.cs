@@ -62,7 +62,9 @@
                     break;
                 //Userstory 8
                 case 8:
-
+                    Console.Write("Välj en dag mellan (1-31):");
+                    int dag = int.Parse(Console.ReadLine());
+                    analys.VisaDagInfo(dag);
                     break;
                 //Userstory 9
                 case 9:
