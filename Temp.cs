@@ -55,7 +55,23 @@ namespace GIK299_L2_Labbgrupp27
         // JONATHAN LÖSER (CASE 4)
         public void HittaLagstaTemp()
         {
-
+            int lagsta = temperaturer[0];
+            for (int i = 1; i < temperaturer.Length; i++)
+            {
+                if (temperaturer[i] < lagsta)
+                {
+                lagsta = temperaturer[i];                    
+                }
+            }
+            Console.WriteLine($"Lägsta temperatur: {lagsta}°C");
+            Console.WriteLine("Dag/Dagar");
+            for (int i = 0; i < temperaturer.Length; i++)
+            {
+                if (temperaturer[i] == lagsta)
+                {
+                    Console.WriteLine($"Dag {i + 1}");
+                }
+            }
         }
         // JONATHAN LÖSER (CASE 5
         public double BeraknaMedian()
