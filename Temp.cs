@@ -46,7 +46,7 @@ namespace GIK299_L2_Labbgrupp27
         }
         public void SorteraFallande()
         {
-            Array.Soft(temperaturer);
+            Array.Sort(temperaturer);
             Array.Reverse(temperaturer);
             VisaAllaTemp();
         }

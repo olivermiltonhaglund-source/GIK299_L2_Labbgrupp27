@@ -12,9 +12,9 @@
             Console.WriteLine("4. Hitta Lägsta temperatur");
             Console.WriteLine("5. Visa median");
             Console.WriteLine("6. Sortera temperaturer");
-            Console.WriteLine("7. Filtrera temperaturer");
-            Console.WriteLine("8. Visa inforamtion om en dag");
-            Console.WriteLine("9. Visa vanligaste temperatur");
+            Console.WriteLine("7.Filtrera temperaturer");
+            Console.WriteLine("8.Visa inforamtion om en dag");
+            Console.WriteLine("9.Visa vanligaste temperatur");
 
             int val = int.Parse(Console.ReadLine());
             //Array med random temp per dag
@@ -27,12 +27,17 @@
             }
             Temp analys = new Temp(temperaturer);
 
-            switch (val)
-            {  // Userstory 1
-                case 1:
+            Console.WriteLine("Tempraturen före sortering");
+            analys.VisaAllaTemp();
+
+            Console.WriteLine("Tempraturen efter sortering");
+            analys.SorteraFallande();
+            analys.VisaAllaTemp();
+            // Userstory 2
+            Console.WriteLine($"Medeltemperatur: {analys.BeraknaMedelTemp():F1}°C");
 
             analys.VisaAllaTemp();
-                    break;
+                  break;
                 // Userstory 2
                 case 2:
             Console.WriteLine($"Medeltemperatur: {analys.BeraknaMedelTemp():F1}°C");
