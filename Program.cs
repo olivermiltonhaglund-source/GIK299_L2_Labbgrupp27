@@ -5,19 +5,23 @@
 
         static void Main(string[] args)
         {
-            Console.WriteLine("J & O TEMPANALYS");
-            Console.WriteLine("1. Visa alla temperaturer");
-            Console.WriteLine("2. Visa medeltemperatur");
-            Console.WriteLine("3. Hitta högsta temperatur");
-            Console.WriteLine("4. Hitta Lägsta temperatur");
-            Console.WriteLine("5. Visa median");
-            Console.WriteLine("6. Sortera temperaturer");
-            Console.WriteLine("7.Filtrera temperaturer");
-            Console.WriteLine("8.Visa inforamtion om en dag");
-            Console.WriteLine("9.Visa vanligaste temperatur");
-            Console.Write("Skriv alternativ här --> ");
-            int val = int.Parse(Console.ReadLine());
-            //Array med random temp per dag
+            while (true)
+            {
+                Console.WriteLine("J & O TEMPANALYS");
+                Console.WriteLine("1. Visa alla temperaturer");
+                Console.WriteLine("2. Visa medeltemperatur");
+                Console.WriteLine("3. Hitta högsta temperatur");
+                Console.WriteLine("4. Hitta Lägsta temperatur");
+                Console.WriteLine("5. Visa median");
+                Console.WriteLine("6. Sortera temperaturer");
+                Console.WriteLine("7.Filtrera temperaturer");
+                Console.WriteLine("8.Visa inforamtion om en dag");
+                Console.WriteLine("9.Visa vanligaste temperatur");
+                Console.WriteLine("0. Avsluta Programmet");
+                Console.Write("Skriv alternativ här --> ");
+                int val = int.Parse(Console.ReadLine());
+            
+               //Array med random temp per dag
             int[] temperaturer = new int[31];
 
             Random random = new Random();
@@ -29,51 +33,54 @@
 
 
 
-            switch (val)
-            { 
-                //Userstory 1
-                case 1:
-            analys.VisaAllaTemp();
-                  break;
-                // Userstory 2
-                case 2:
-            Console.WriteLine($"Medeltemperatur: {analys.BeraknaMedelTemp():F1}°C");
-                    break;
-                //Userstory 3
-                case 3:
-                    analys.HittaHogstaTemp();
-                    break;
-                //Userstory 4
-                case 4:
+                switch (val)
+                {
+                    case 0:
+                        return;
+                    //Userstory 1
+                    case 1:
+                        analys.VisaAllaTemp();
+                        break;
+                    // Userstory 2
+                    case 2:
+                        Console.WriteLine($"Medeltemperatur: {analys.BeraknaMedelTemp():F1}°C");
+                        break;
+                    //Userstory 3
+                    case 3:
+                        analys.HittaHogstaTemp();
+                        break;
+                    //Userstory 4
+                    case 4:
 
-                    break;
-                //Userstory 5
-                case 5:
+                        break;
+                    //Userstory 5
+                    case 5:
 
-                    break;
-                //Userstory 6
-                case 6:
-                Console.WriteLine("Tempraturen efter sortering");
-                analys.SorteraFallande();
-                    break;
-                //Userstory 7
-                case 7:
+                        break;
+                    //Userstory 6
+                    case 6:
+                        Console.WriteLine("Tempraturen efter sortering");
+                        analys.SorteraFallande();
+                        break;
+                    //Userstory 7
+                    case 7:
 
-                    break;
-                //Userstory 8
-                case 8:
-                    Console.Write("Välj en dag mellan (1-31):");
-                    int dag = int.Parse(Console.ReadLine());
-                    analys.VisaDagInfo(dag);
-                    break;
-                //Userstory 9
-                case 9:
+                        break;
+                    //Userstory 8
+                    case 8:
+                        Console.Write("Välj en dag mellan (1-31):");
+                        int dag = int.Parse(Console.ReadLine());
+                        analys.VisaDagInfo(dag);
+                        break;
+                    //Userstory 9
+                    case 9:
 
-                    break;
-                default:
-                    Console.WriteLine("Ogiltigt val. Välj en siffra mellan 1 och 9");
-                    break;
+                        break;
 
+                    default:
+                        Console.WriteLine("Välj en siffra mellan 0 och 9, Försök igen");
+                        break;
+                }
             }
            
              
