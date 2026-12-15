@@ -52,12 +52,12 @@ namespace GIK299_L2_Labbgrupp27
                 }
             }
         }
-        // JONATHAN LÖSER
+        // JONATHAN LÖSER (CASE 4)
         public void HittaLagstaTemp()
         {
 
         }
-        // JONATHAN LÖSER
+        // JONATHAN LÖSER (CASE 5
         public double BeraknaMedian()
         {
             return 0;
