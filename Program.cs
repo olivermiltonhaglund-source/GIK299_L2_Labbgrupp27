@@ -15,7 +15,7 @@
             Console.WriteLine("7.Filtrera temperaturer");
             Console.WriteLine("8.Visa inforamtion om en dag");
             Console.WriteLine("9.Visa vanligaste temperatur");
-
+            Console.Write("Skriv alternativ här --> ");
             int val = int.Parse(Console.ReadLine());
             //Array med random temp per dag
             int[] temperaturer = new int[31];
@@ -27,21 +27,50 @@
             }
             Temp analys = new Temp(temperaturer);
 
-            Console.WriteLine("Tempraturen före sortering");
-            analys.VisaAllaTemp();
 
-            Console.WriteLine("Tempraturen efter sortering");
-            analys.SorteraFallande();
-            analys.VisaAllaTemp();
-            // Userstory 2
-            Console.WriteLine($"Medeltemperatur: {analys.BeraknaMedelTemp():F1}°C");
 
+            switch (val)
+            { 
+                //Userstory 1
+                case 1:
             analys.VisaAllaTemp();
                   break;
                 // Userstory 2
                 case 2:
             Console.WriteLine($"Medeltemperatur: {analys.BeraknaMedelTemp():F1}°C");
-                    break;   
+                    break;
+                //Userstory 3
+                case 3:
+
+                    break;
+                //Userstory 4
+                case 4:
+
+                    break;
+                //Userstory 5
+                case 5:
+
+                    break;
+                //Userstory 6
+                case 6:
+                Console.WriteLine("Tempraturen efter sortering");
+                analys.SorteraFallande();
+                    break;
+                //Userstory 7
+                case 7:
+
+                    break;
+                //Userstory 8
+                case 8:
+
+                    break;
+                //Userstory 9
+                case 9:
+
+                    break;
+                default:
+                    Console.WriteLine("Ogiltigt val. Välj en siffra mellan 1 och 9");
+                    break;
 
             }
            
