@@ -94,7 +94,7 @@ namespace GIK299_L2_Labbgrupp27
 
                 for (int jamfortemp = 0; jamfortemp < temperaturer.Length; jamfortemp++)
                 {
-                    if (temperaturer[i] == temperaturer[j])
+                    if (temperaturer[i] == temperaturer[jamfortemp])
                     {
                         antal++;
                     }

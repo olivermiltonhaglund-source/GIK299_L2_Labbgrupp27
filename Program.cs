@@ -19,15 +19,12 @@
                 Console.WriteLine("9.Visa vanligaste temperatur");
                 Console.WriteLine("0. Avsluta Programmet");
                 Console.Write("Skriv alternativ här --> ");
-                int val;
-                while(!int.TryParse(Console.ReadLine(), out val))
-                {
-                    Console.WriteLine("Du lär skriva en siffra.");
-                }
-                    
-            
-               //Array med random temp per dag
-            int[] temperaturer = new int[31];
+                int val = int.Parse(Console.ReadLine());
+
+
+
+                //Array med random temp per dag
+                int[] temperaturer = new int[31];
 
             Random random = new Random();
             for (int i = 0; i < temperaturer.Length; i++)
