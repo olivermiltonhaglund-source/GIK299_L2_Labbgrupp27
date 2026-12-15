@@ -52,10 +52,12 @@ namespace GIK299_L2_Labbgrupp27
                 }
             }
         }
+        // JONATHAN LÖSER
         public void HittaLagstaTemp()
         {
 
         }
+        // JONATHAN LÖSER
         public double BeraknaMedian()
         {
             return 0;
@@ -66,14 +68,17 @@ namespace GIK299_L2_Labbgrupp27
             Array.Reverse(temperaturer);
             VisaAllaTemp();
         }
+        // OLIVER LÖSER
         public void VisaDagInfo(int dag)
         {
 
         }
+        // OLIVER LÖSER
         public void VisaVanligasteTemp()
         {
 
         }
+        //NÅGON AV OSS LÖSER
         public void FiltreraTemp(int temperaturgrans)
         {
 
