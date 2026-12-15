@@ -14,15 +14,12 @@
                 Console.WriteLine("4. Hitta Lägsta temperatur");
                 Console.WriteLine("5. Visa median");
                 Console.WriteLine("6. Sortera temperaturer");
-                Console.WriteLine("7.Filtrera temperaturer");
-                Console.WriteLine("8.Visa inforamtion om en dag");
-                Console.WriteLine("9.Visa vanligaste temperatur");
+                Console.WriteLine("7. Filtrera temperaturer");
+                Console.WriteLine("8. Visa inforamtion om en dag");
+                Console.WriteLine("9. Visa vanligaste temperatur");
                 Console.WriteLine("0. Avsluta Programmet");
                 Console.Write("Skriv alternativ här --> ");
                 int val = int.Parse(Console.ReadLine());
-
-
-
                 //Array med random temp per dag
                 int[] temperaturer = new int[31];
 
