@@ -17,7 +17,7 @@ namespace GIK299_L2_Labbgrupp27
         {
             for (int i = 0; i < temperaturer.Length; i++)
             {
-                Console.WriteLine($"Dag {i + 1}: {temperaturer[i]}°C");
+                Console.WriteLine($"Dag i Maj {i + 1}: {temperaturer[i]}°C");
             }
 
         }
