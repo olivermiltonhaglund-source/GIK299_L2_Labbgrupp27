@@ -44,7 +44,9 @@ namespace GIK299_L2_Labbgrupp27
         }
         public void SorteraFallande()
         {
-
+            Array.Soft(temperaturer);
+            Array.Reverse(temperaturer);
+            VisaAllaTemp();
         }
         public void VisaDagInfo(int dag)
         {
