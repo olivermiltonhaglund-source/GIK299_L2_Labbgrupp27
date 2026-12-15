@@ -46,7 +46,7 @@ namespace GIK299_L2_Labbgrupp27
             Console.WriteLine("Dag/Dagar");
             for (int i = 0; i < temperaturer.Length; i++)
             {
-                if (temperaturer[i]== hogsta)
+                if (temperaturer[i] == hogsta)
                 {
                     Console.WriteLine($"Dag {i + 1}");
                 }
