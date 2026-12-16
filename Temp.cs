@@ -105,6 +105,11 @@ namespace GIK299_L2_Labbgrupp27
          // Oliver löser (Case 8) VERKAR FUNKA!
         public void VisaDagInfo(int dag)
         {
+            if (dag < 1 || dag > temperaturer.Length)
+            {
+                Console.WriteLine("Ogiltig dag");
+                return;
+            }
             Console.WriteLine($"Dag {dag}: {temperaturer[dag - 1]}°C");
             if (dag > 1)
             {
@@ -114,10 +119,7 @@ namespace GIK299_L2_Labbgrupp27
             {
                 Console.WriteLine($"Dag efter: {temperaturer[dag]}°C");
             }
-            if (dag < 1 || dag > 31)
-            {
-                Console.WriteLine("Ogiltig dag");
-            }
+            
         }
         // OLIVER LÖSER (CASE 9 ) FUNKAR INTE ÄN!
         public void VisaVanligasteTemp()
