@@ -12,7 +12,7 @@ namespace GIK299_L2_Labbgrupp27
         {
             this.temperaturer = temperaturer;
         }
-
+        //CASE 1
         public void VisaAllaTemp()
         {
             for (int i = 0; i < temperaturer.Length; i++)
@@ -21,7 +21,7 @@ namespace GIK299_L2_Labbgrupp27
             }
 
         }
-
+        // CASE 2
         public double BeraknaMedelTemp()
         {
             int summa = 0;
@@ -32,7 +32,8 @@ namespace GIK299_L2_Labbgrupp27
             }
             return (double)summa / temperaturer.Length;
         }
-        public void HittaHogstaTemp()
+        //CASE 3
+        public void HittaHogstaTemp() 
         {
             int hogsta = temperaturer[0];
             for (int i = 1; i < temperaturer.Length; i++)
@@ -73,7 +74,7 @@ namespace GIK299_L2_Labbgrupp27
                 }
             }
         }
-        // JONATHAN LÖSER (CASE 5
+        // JONATHAN LÖSER (CASE 5)
         public double BeraknaMedian()
         {
             int[] kopia = new int[temperaturer.Length];
@@ -87,30 +88,38 @@ namespace GIK299_L2_Labbgrupp27
 
             return kopia[mitten];
         }
+        //Case 6
         public void SorteraFallande()
         {
             Array.Sort(temperaturer);
             Array.Reverse(temperaturer);
             VisaAllaTemp();
         }
-        // OLIVER LÖSER
+        // Någon av oss löser (Case 7)
+        
+        
+        public void FiltreraTemp(int temperaturgrans)
+        {
+
+        }
+         // Oliver löser (Case 8)
         public void VisaDagInfo(int dag)
         {
-            Console.WriteLine($"Dag {dag}: {temperaturer[dag-1]}°C");
-            if (dag> 1)
+            Console.WriteLine($"Dag {dag}: {temperaturer[dag - 1]}°C");
+            if (dag > 1)
             {
                 Console.WriteLine($"Dag innan: {temperaturer[dag - 2]}°C");
             }
-            if (dag< 31)
+            if (dag < 31)
             {
                 Console.WriteLine($"Dag efter: {temperaturer[dag]}°C");
             }
-            if (dag< 1 || dag> 31)
+            if (dag < 1 || dag > 31)
             {
                 Console.WriteLine("Ogiltig dag");
             }
         }
-        // OLIVER LÖSER
+        // OLIVER LÖSER (CASE 9 )
         public void VisaVanligasteTemp()
         {
             for (int i = 0; i < temperaturer.Length; i++)
@@ -126,13 +135,7 @@ namespace GIK299_L2_Labbgrupp27
                 }
             }
         }
-        //NÅGON AV OSS LÖSER
-        public void FiltreraTemp(int temperaturgrans)
-        {
 
-        }
-
-        
 
 
 

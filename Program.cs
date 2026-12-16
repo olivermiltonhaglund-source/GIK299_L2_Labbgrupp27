@@ -38,45 +38,84 @@
                         return;
                     //Userstory 1
                     case 1:
+                        Console.Clear();
                         analys.VisaAllaTemp();
+                        Console.Write("Klicka Enter");
+                        Console.ReadLine();
+                        Console.Clear();
                         break;
                     // Userstory 2
                     case 2:
+                        Console.Clear();
                         Console.WriteLine($"Medeltemperatur: {analys.BeraknaMedelTemp():F1}°C");
+                        Console.Write("Klicka Enter");
+                        Console.ReadLine();
+                        Console.Clear();
                         break;
                     //Userstory 3
                     case 3:
+                        Console.Clear();
                         analys.HittaHogstaTemp();
+                        Console.Write("Klicka Enter");
+                        Console.ReadLine();
+                        Console.Clear();
                         break;
                     //Userstory 4
                     case 4:
+                        Console.Clear();
                         analys.HittaLagstaTemp();
+                        Console.Write("Klicka Enter");
+                        Console.ReadLine();
+                        Console.Clear();
                         break;
                     //Userstory 5
                     case 5:
+                        Console.Clear();
                         Console.WriteLine($"Median: {analys.BeraknaMedian():F1}°C");
+                        Console.Write("Klicka Enter");
+                        Console.ReadLine();
+                        Console.Clear();
                         break;
                     //Userstory 6
                     case 6:
+                        Console.Clear();
                         Console.WriteLine("Tempraturen efter sortering");
                         analys.SorteraFallande();
+                        Console.Write("Klicka Enter");
+                        Console.ReadLine();
+                        Console.Clear();
                         break;
                     //Userstory 7
                     case 7:
-                        Console.Write("Välj en dag mellan (1-31):");
-                        int dag = int.Parse(Console.ReadLine());
-                        analys.VisaDagInfo(dag);
+                        Console.Clear();
+                        
+                        
+                        Console.Write("Klicka Enter");
+                        Console.ReadLine();
+                        Console.Clear();
                         break;
                     //Userstory 8
                     case 8:
-                        analys.VisaVanligasteTemp();
+                        Console.Clear();
+                        Console.Write("Välj en dag mellan (1-31):");
+                        int dag = int.Parse(Console.ReadLine());
+                        analys.VisaDagInfo(dag);
+                        Console.Write("Klicka Enter");
+                        Console.ReadLine();
+                        Console.Clear();
                         break;
+                        
                     //Userstory 9
                     case 9:
-
+                        Console.Clear();
+                        analys.VisaVanligasteTemp();
+                        Console.Write("Klicka Enter");
+                        Console.ReadLine();
+                        Console.Clear();
                         break;
 
                     default:
+                        Console.Clear();
                         Console.WriteLine("Välj en siffra mellan 0 och 9, Försök igen");
                         break;
                 }
