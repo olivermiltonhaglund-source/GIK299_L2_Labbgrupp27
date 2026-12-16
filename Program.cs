@@ -93,7 +93,17 @@
                     //Userstory 7
                     case 7:
                         Console.Clear();
-                        
+                        Console.Write("Dagar med högra temperatur än °C:");
+                        if (int.TryParse(Console.ReadLine(), out int grans))
+                        {
+                            analys.FiltreraTemp(grans);
+                        }
+                        else
+                        {
+                            Console.WriteLine("------------------------------------------------");
+                            Console.WriteLine("Skriv med Siffor och använd Heltal, Försök igen!");
+                            Console.WriteLine("------------------------------------------------");
+                        }
                          
                         Console.Write("Klicka Enter för att återgå till start meny");
                         Console.ReadLine();

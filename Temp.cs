@@ -100,7 +100,14 @@ namespace GIK299_L2_Labbgrupp27
         
         public void FiltreraTemp(int temperaturgrans)
         {
-
+            for (int i = 0; i < temperaturer.Length;i++)
+            {
+                if (temperaturer[i]> temperaturgrans)
+                {
+                    Console.WriteLine($"Dag {i+1}: {temperaturer[i]}°C");
+                }
+            }
+                
         }   
          // Oliver löser (Case 8) VERKAR FUNKA!
         public void VisaDagInfo(int dag)
