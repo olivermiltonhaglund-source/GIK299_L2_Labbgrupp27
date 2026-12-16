@@ -5,6 +5,15 @@
 
         static void Main(string[] args)
         {
+            //Array med random temp per dag
+            int[] temperaturer = new int[31];
+
+            Random random = new Random();
+            for (int i = 0; i < temperaturer.Length; i++)
+            {
+                temperaturer[i] = random.Next(0, 32);
+            }
+            Temp analys = new Temp(temperaturer);
             while (true)
             {
                 Console.WriteLine("J & O TEMPANALYS");
@@ -20,18 +29,6 @@
                 Console.WriteLine("0. Avsluta Programmet");
                 Console.Write("Skriv alternativ här --> ");
                 int val = int.Parse(Console.ReadLine());
-                //Array med random temp per dag
-                int[] temperaturer = new int[31];
-
-            Random random = new Random();
-            for (int i = 0; i < temperaturer.Length; i++)
-            {
-                temperaturer[i] = random.Next(0, 32);
-            }
-            Temp analys = new Temp(temperaturer);
-
-
-
                 switch (val)
                 {
                     case 0:
@@ -40,7 +37,7 @@
                     case 1:
                         Console.Clear();
                         analys.VisaAllaTemp();
-                        Console.Write("Klicka Enter");
+                        Console.Write("Klicka Enter för att återgå till start meny");
                         Console.ReadLine();
                         Console.Clear();
                         break;
@@ -48,7 +45,7 @@
                     case 2:
                         Console.Clear();
                         Console.WriteLine($"Medeltemperatur: {analys.BeraknaMedelTemp():F1}°C");
-                        Console.Write("Klicka Enter");
+                        Console.Write("Klicka Enter för att återgå till start meny");
                         Console.ReadLine();
                         Console.Clear();
                         break;
@@ -56,7 +53,7 @@
                     case 3:
                         Console.Clear();
                         analys.HittaHogstaTemp();
-                        Console.Write("Klicka Enter");
+                        Console.Write("Klicka Enter för att återgå till start meny");
                         Console.ReadLine();
                         Console.Clear();
                         break;
@@ -64,7 +61,7 @@
                     case 4:
                         Console.Clear();
                         analys.HittaLagstaTemp();
-                        Console.Write("Klicka Enter");
+                        Console.Write("Klicka Enter för att återgå till start meny");
                         Console.ReadLine();
                         Console.Clear();
                         break;
@@ -72,7 +69,7 @@
                     case 5:
                         Console.Clear();
                         Console.WriteLine($"Median: {analys.BeraknaMedian():F1}°C");
-                        Console.Write("Klicka Enter");
+                        Console.Write("Klicka Enter för att återgå till start meny");
                         Console.ReadLine();
                         Console.Clear();
                         break;
@@ -81,7 +78,7 @@
                         Console.Clear();
                         Console.WriteLine("Tempraturen efter sortering");
                         analys.SorteraFallande();
-                        Console.Write("Klicka Enter");
+                        Console.Write("Klicka Enter för att återgå till start meny");
                         Console.ReadLine();
                         Console.Clear();
                         break;
@@ -89,8 +86,8 @@
                     case 7:
                         Console.Clear();
                         
-                        
-                        Console.Write("Klicka Enter");
+                         
+                        Console.Write("Klicka Enter för att återgå till start meny");
                         Console.ReadLine();
                         Console.Clear();
                         break;
@@ -100,16 +97,16 @@
                         Console.Write("Välj en dag mellan (1-31):");
                         int dag = int.Parse(Console.ReadLine());
                         analys.VisaDagInfo(dag);
-                        Console.Write("Klicka Enter");
+                        Console.Write("Klicka Enter för att återgå till start meny");
                         Console.ReadLine();
                         Console.Clear();
                         break;
                         
-                    //Userstory 9
+                    //Userstory 9 
                     case 9:
                         Console.Clear();
                         analys.VisaVanligasteTemp();
-                        Console.Write("Klicka Enter");
+                        Console.Write("Klicka Enter för att återgå till start meny");
                         Console.ReadLine();
                         Console.Clear();
                         break;
