@@ -107,7 +107,9 @@ namespace GIK299_L2_Labbgrupp27
         {
             if (dag < 1 || dag > temperaturer.Length)
             {
-                Console.WriteLine("Ogiltig dag");
+                Console.WriteLine("---------------------------");
+                Console.WriteLine("Skriv en dag från 1 till 31!");
+                Console.WriteLine("---------------------------");
                 return;
             }
             Console.WriteLine($"Dag {dag}: {temperaturer[dag - 1]}°C");

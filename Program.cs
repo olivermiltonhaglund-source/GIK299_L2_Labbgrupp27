@@ -28,7 +28,15 @@
                 Console.WriteLine("9. Visa vanligaste temperatur");
                 Console.WriteLine("0. Avsluta Programmet");
                 Console.Write("Skriv alternativ här --> ");
-                int val = int.Parse(Console.ReadLine());
+                if (!int.TryParse(Console.ReadLine(),out int val))
+                {
+                    Console.Clear();
+                    Console.WriteLine("-------------------------------");
+                    Console.WriteLine("Skriv med Siffror, Försök igen!");
+                    Console.WriteLine("-------------------------------");
+                    continue;
+                }
+
                 switch (val)
                 {
                     case 0:
@@ -95,8 +103,16 @@
                     case 8:
                         Console.Clear();
                         Console.Write("Välj en dag mellan (1-31):");
-                        int dag = int.Parse(Console.ReadLine());
-                        analys.VisaDagInfo(dag);
+                        if (int.TryParse(Console.ReadLine(),out int dag))
+                        {
+                            analys.VisaDagInfo(dag);
+                        }
+                        else
+                        {
+                            Console.WriteLine("------------------------------");
+                            Console.WriteLine("Skriv med Siffror,Försök igen!");
+                            Console.WriteLine("------------------------------");
+                        }
                         Console.Write("Klicka Enter för att återgå till start meny");
                         Console.ReadLine();
                         Console.Clear();
@@ -114,7 +130,9 @@
 
                     default:
                         Console.Clear();
-                        Console.WriteLine("Välj en siffra mellan 0 och 9, Försök igen");
+                        Console.WriteLine("-------------------------------------------");
+                        Console.WriteLine("Välj en siffra mellan 0 och 9, Försök igen!");
+                        Console.WriteLine("-------------------------------------------");
                         break;
                 }
             }
