@@ -105,6 +105,7 @@
                     //Userstory 9 
                     case 9:
                         Console.Clear();
+                        
                         analys.VisaVanligasteTemp();
                         Console.Write("Klicka Enter för att återgå till start meny");
                         Console.ReadLine();

@@ -101,7 +101,7 @@ namespace GIK299_L2_Labbgrupp27
         public void FiltreraTemp(int temperaturgrans)
         {
 
-        }
+        }   
          // Oliver löser (Case 8) VERKAR FUNKA!
         public void VisaDagInfo(int dag)
         {
@@ -122,6 +122,8 @@ namespace GIK299_L2_Labbgrupp27
         // OLIVER LÖSER (CASE 9 ) FUNKAR INTE ÄN!
         public void VisaVanligasteTemp()
         {
+            int vanligastetemp = 0;
+            int oftast = 0;
             for (int i = 0; i < temperaturer.Length; i++)
             {
                 int antal = 0;
@@ -133,7 +135,14 @@ namespace GIK299_L2_Labbgrupp27
                         antal++;
                     }
                 }
+                if (antal > oftast)
+                {
+                    oftast = antal;
+                    vanligastetemp = temperaturer[i];
+                }
+                
             }
+            Console.WriteLine($"Vanligaste Temperatur: {vanligastetemp}°C");
         }
 
 
