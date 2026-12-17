@@ -92,16 +92,16 @@
                     //Userstory 7
                     case 7:
                         Console.Clear();
-                        Console.Write("Dagar med högra temperatur än (MAX 31 grader) °C:");
-                        if (int.TryParse(Console.ReadLine(), out int grans))
+                        Console.Write("Dagar med högra temperatur än:");
+                        if (int.TryParse(Console.ReadLine(), out int grans) && grans is >= 1 and <= 31)
                         {
                             analys.FiltreraTemp(grans);
                         }
                         else
                         {
-                            Console.WriteLine("------------------------------------------------");
-                            Console.WriteLine("Skriv med Siffor och använd Heltal, Försök igen!");
-                            Console.WriteLine("------------------------------------------------");
+                            Console.WriteLine("-------------------------------------------------------------------------");
+                            Console.WriteLine("Skriv med ett tal från (1-31) med siffror och använd heltal, Försök igen!");
+                            Console.WriteLine("-------------------------------------------------------------------------");
                         }
                         
                         Console.Write("Klicka Enter för att återgå till start meny");
@@ -113,7 +113,7 @@
                     case 8:
                         Console.Clear();
                         Console.Write("Välj en dag mellan (1-31):");
-                        if (int.TryParse(Console.ReadLine(),out int dag))
+                        if (int.TryParse(Console.ReadLine(), out int dag))
                         {
                             analys.VisaDagInfo(dag);
                         }
@@ -123,6 +123,7 @@
                             Console.WriteLine("Skriv med Siffror,Försök igen!");
                             Console.WriteLine("------------------------------");
                         }
+                        
                         Console.Write("Klicka Enter för att återgå till start meny");
                         Console.ReadLine();
                         Console.Clear();
