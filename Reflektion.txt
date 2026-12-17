@@ -1,0 +1,7 @@
+Oliver och Jonathans gemensamma reflektion
+
+Vårt program har en array med 31 platser eftersom Maj har 31 dagar.
+Om Disa vill lägga till mer dagar eller mer månader är detta ett problem i vår nuvarande kod eftersom vi har en fast array.
+För att uppnå hennes mål skulle vi behöva skapa en större array. Vi behöver också ändra vissa delar av koden eftersom koden är anpassad för 31 dagar.
+En lösning på allt det här skulle nog varit att använda en lista eftersom vi kan lägga till flera temperaturer utan bestämd storlek i förväg.
+Det skulle nog kunna fixa Disa problem.

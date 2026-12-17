@@ -96,9 +96,22 @@ namespace GIK299_L2_Labbgrupp27
         
         public void SorteraFallande()
         {
-            Array.Sort(temperaturer);
-            Array.Reverse(temperaturer);
-            VisaAllaTemp();
+            int[] sorterade = (int[])temperaturer.Clone();
+            int[] dagar = new int[31];
+
+            for (int i = 0; i < dagar.Length; i++)
+            {
+                dagar[i] = i + 1;
+            }
+
+            Array.Sort(sorterade, dagar);
+            Array.Reverse(sorterade);
+            Array.Reverse(dagar);
+
+            for (int i = 0; i < sorterade.Length; i++)
+            {
+                Console.WriteLine($"Dag i Maj {dagar[i]}: {sorterade[i]}°C");
+            }
         }
         
         
