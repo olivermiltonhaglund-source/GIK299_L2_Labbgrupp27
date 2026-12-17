@@ -7,12 +7,13 @@
         {
             //Array med random temp per dag
             int[] temperaturer = new int[31];
-
+            // Vi valde Random för att undvika att skriva in temperaturer för hand varje gång vi testar.
             Random random = new Random();
             for (int i = 0; i < temperaturer.Length; i++)
             {
                 temperaturer[i] = random.Next(0, 32);
             }
+            // Metorena anropas via detta objekt:)
             Temp analys = new Temp(temperaturer);
             while (true)
             {
@@ -28,12 +29,15 @@
                 Console.WriteLine("9. Visa vanligaste temperatur");
                 Console.WriteLine("0. Avsluta Programmet");
                 Console.Write("Skriv alternativ här --> ");
+                // try parse så programmet inte krashar vid fel format
+                // och är en bra ut bytare mot try-catch
+
                 if (!int.TryParse(Console.ReadLine(),out int val))
                 {
                     Console.Clear();
-                    Console.WriteLine("-------------------------------");
-                    Console.WriteLine("Skriv med Siffror, Försök igen!");
-                    Console.WriteLine("-------------------------------");
+                    Console.WriteLine("------------------------------------------");
+                    Console.WriteLine("Skriv med Siffror och heltal, Försök igen!");
+                    Console.WriteLine("------------------------------------------");
                     continue;
                 }
 
@@ -109,7 +113,8 @@
                         Console.Clear();
                         break;
 
-                    //Userstory 8
+                    //Userstory 8: om det blir fel inmating så får användaren en varning
+                    // och får börja om projektet
                     case 8:
                         Console.Clear();
                         Console.Write("Välj en dag mellan (1-31):");
@@ -138,7 +143,9 @@
                         Console.ReadLine();
                         Console.Clear();
                         break;
-
+                        // om användaren väljer något annat är 0 till 9 så får den detta meddelande
+                        // denna lösning är då åt för höga siffror medan try parsen till menyn
+                        // gäller vid helt fel inmatning, så defaulten och try parsen jobbar tillsammans.
                     default:
                         Console.Clear();
                         Console.WriteLine("-------------------------------------------");
