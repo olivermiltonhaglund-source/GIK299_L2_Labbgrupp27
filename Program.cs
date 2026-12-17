@@ -84,7 +84,6 @@
                     //Userstory 6
                     case 6:
                         Console.Clear();
-                        Console.WriteLine("Tempraturen efter sortering");
                         analys.SorteraFallande();
                         Console.Write("Klicka Enter för att återgå till start meny");
                         Console.ReadLine();
