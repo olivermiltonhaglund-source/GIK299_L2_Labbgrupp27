@@ -24,7 +24,7 @@
                 Console.WriteLine("5. Visa median");
                 Console.WriteLine("6. Sortera temperaturer");
                 Console.WriteLine("7. Filtrera temperaturer");
-                Console.WriteLine("8. Visa inforamtion om en dag");
+                Console.WriteLine("8. Visa information om en dag");
                 Console.WriteLine("9. Visa vanligaste temperatur");
                 Console.WriteLine("0. Avsluta Programmet");
                 Console.Write("Skriv alternativ här --> ");
@@ -92,7 +92,7 @@
                     //Userstory 7
                     case 7:
                         Console.Clear();
-                        Console.Write("Dagar med högra temperatur än:");
+                        Console.Write("Dagar med högre temperatur än:");
                         if (int.TryParse(Console.ReadLine(), out int grans) && grans is >= 1 and <= 31)
                         {
                             analys.FiltreraTemp(grans);
