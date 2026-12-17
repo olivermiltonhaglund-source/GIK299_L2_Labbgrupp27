@@ -4,15 +4,17 @@ using System.Text;
 
 namespace GIK299_L2_Labbgrupp27
 {
+    // samlar temperaturdatan för maj och analyserar på ett ställe
     internal class Temp
     {
-        private int[] temperaturer;
 
+        private int[] temperaturer;
+        
         public Temp(int[] temperaturer)
         {
             this.temperaturer = temperaturer;
         }
-        
+        // user story 1: viser temperaturen för varje dag
         public void VisaAllaTemp()
         {
             for (int i = 0; i < temperaturer.Length; i++)
@@ -21,7 +23,8 @@ namespace GIK299_L2_Labbgrupp27
             }
 
         }
-        
+        // User story 2. Summan görs om till double
+        // så att vi får.
         public double BeraknaMedelTemp()
         {
             int summa = 0;
@@ -32,7 +35,7 @@ namespace GIK299_L2_Labbgrupp27
             }
             return (double)summa / temperaturer.Length;
         }
-
+        // user story 3: högsta temperaturen och alla dagar som hade den
         public void HittaHogstaTemp() 
         {
             int hogsta = temperaturer[0];
@@ -43,6 +46,7 @@ namespace GIK299_L2_Labbgrupp27
                     hogsta = temperaturer[i];
                 }
             }
+            // andra loopen behövs så att flera dagar delar samma värde
             Console.WriteLine($"Högsta temperatur: {hogsta}°C");
             Console.WriteLine("Dag/Dagar");
             for (int i = 0; i < temperaturer.Length; i++)
@@ -53,7 +57,7 @@ namespace GIK299_L2_Labbgrupp27
                 }
             }
         }
-        
+        // User story 4: lägsta temperaturen å alla adgar som hade den
         public void HittaLagstaTemp()
         {
             int lagsta = temperaturer[0];
@@ -74,7 +78,7 @@ namespace GIK299_L2_Labbgrupp27
                 }
             }
         }
-       
+       // User Story 5: median. Vi sorterar en kopia och beräknar medianen
         public double BeraknaMedian()
         {
             int[] kopia = new int[temperaturer.Length];
@@ -88,6 +92,7 @@ namespace GIK299_L2_Labbgrupp27
 
             return kopia[mitten];
         }
+        // User story 6: Visar temperaturerna sorterade
         
         public void SorteraFallande()
         {
@@ -97,7 +102,8 @@ namespace GIK299_L2_Labbgrupp27
         }
         
         
-        
+        // User story 7: visar bara dagar med temperaturer över gränsen som 
+        // användaren anger
         public void FiltreraTemp(int temperaturgrans)
         {
             int antal = 0;
@@ -110,7 +116,7 @@ namespace GIK299_L2_Labbgrupp27
                     antal++;
                 }
             }
-                
+        // Säger att inget hittades istället för att inte skriva ut något alls
             if (antal == 0)
             {
                 Console.WriteLine("----------------------------------------------------");
@@ -118,7 +124,9 @@ namespace GIK299_L2_Labbgrupp27
                 Console.WriteLine("----------------------------------------------------");
             }
         }   
-         
+        // User Story 8: temperaturen för en dag samt den innan och efter.
+        // Istället för att programmet krashar om de väljer 1 eller 31 så visar
+        // den bara degen efter på 1 och dagen innan på 31.
         public void VisaDagInfo(int dag)
         {
             if (dag < 1 || dag > temperaturer.Length)
@@ -139,7 +147,7 @@ namespace GIK299_L2_Labbgrupp27
             }
             
         }
-        
+        // User story 9: Vanligaste temperaturen
         public void VisaVanligasteTemp()
         {
             int vanligastetemp = 0;
