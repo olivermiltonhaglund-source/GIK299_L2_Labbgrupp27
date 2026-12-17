@@ -41,7 +41,7 @@
                 {
                     case 0:
                         return;
-                    //Userstory 1
+                    // Userstory 1
                     case 1:
                         Console.Clear();
                         analys.VisaAllaTemp();
@@ -57,7 +57,7 @@
                         Console.ReadLine();
                         Console.Clear();
                         break;
-                    //Userstory 3
+                    // Userstory 3
                     case 3:
                         Console.Clear();
                         analys.HittaHogstaTemp();
@@ -65,7 +65,7 @@
                         Console.ReadLine();
                         Console.Clear();
                         break;
-                    //Userstory 4
+                    // Userstory 4
                     case 4:
                         Console.Clear();
                         analys.HittaLagstaTemp();
@@ -73,7 +73,7 @@
                         Console.ReadLine();
                         Console.Clear();
                         break;
-                    //Userstory 5
+                    // Userstory 5
                     case 5:
                         Console.Clear();
                         Console.WriteLine($"Median: {analys.BeraknaMedian():F1}°C");
@@ -81,7 +81,7 @@
                         Console.ReadLine();
                         Console.Clear();
                         break;
-                    //Userstory 6
+                    // Userstory 6
                     case 6:
                         Console.Clear();
                         analys.SorteraFallande();
@@ -89,7 +89,7 @@
                         Console.ReadLine();
                         Console.Clear();
                         break;
-                    //Userstory 7
+                    // Userstory 7
                     case 7:
                         Console.Clear();
                         Console.Write("Dagar med högra temperatur än:");
@@ -109,7 +109,7 @@
                         Console.Clear();
                         break;
 
-                    //Userstory 8
+                    // Userstory 8
                     case 8:
                         Console.Clear();
                         Console.Write("Välj en dag mellan (1-31):");
@@ -129,7 +129,7 @@
                         Console.Clear();
                         break;
                         
-                    //Userstory 9 
+                    // Userstory 9 
                     case 9:
                         Console.Clear();
                         

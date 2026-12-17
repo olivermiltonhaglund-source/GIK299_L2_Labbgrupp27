@@ -12,7 +12,7 @@ namespace GIK299_L2_Labbgrupp27
         {
             this.temperaturer = temperaturer;
         }
-        //CASE 1
+        // CASE 1
         public void VisaAllaTemp()
         {
             for (int i = 0; i < temperaturer.Length; i++)
@@ -32,7 +32,7 @@ namespace GIK299_L2_Labbgrupp27
             }
             return (double)summa / temperaturer.Length;
         }
-        //CASE 3
+        // CASE 3
         public void HittaHogstaTemp() 
         {
             int hogsta = temperaturer[0];
@@ -53,7 +53,7 @@ namespace GIK299_L2_Labbgrupp27
                 }
             }
         }
-        // JONATHAN LÖSER (CASE 4)
+        // CASE 4
         public void HittaLagstaTemp()
         {
             int lagsta = temperaturer[0];
@@ -74,7 +74,7 @@ namespace GIK299_L2_Labbgrupp27
                 }
             }
         }
-        // JONATHAN LÖSER (CASE 5)
+        // CASE 5
         public double BeraknaMedian()
         {
             int[] kopia = new int[temperaturer.Length];
@@ -88,15 +88,14 @@ namespace GIK299_L2_Labbgrupp27
 
             return kopia[mitten];
         }
-        //Case 6
+        // CASE 6
         public void SorteraFallande()
         {
             Array.Sort(temperaturer);
             Array.Reverse(temperaturer);
             VisaAllaTemp();
         }
-        // Någon av oss löser (Case 7)
-        
+        // CASE 7
         
         public void FiltreraTemp(int temperaturgrans)
         {
@@ -109,7 +108,7 @@ namespace GIK299_L2_Labbgrupp27
             }
                 
         }   
-         // Oliver löser (Case 8) VERKAR FUNKA!
+        // CASE 8
         public void VisaDagInfo(int dag)
         {
             if (dag < 1 || dag > temperaturer.Length)
@@ -130,7 +129,7 @@ namespace GIK299_L2_Labbgrupp27
             }
             
         }
-        // OLIVER LÖSER (CASE 9 ) FUNKAR INTE ÄN!
+        // CASE 9
         public void VisaVanligasteTemp()
         {
             int vanligastetemp = 0;
